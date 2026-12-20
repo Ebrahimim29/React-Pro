@@ -1,4 +1,4 @@
-import { Children, createContext } from "react";
+import { children, createContext, useState } from "react";
 
 const initialUsers = [
     { id: 1, name: "Jamil Iraji", email: "JamilIraji@gmail.com" },
@@ -11,7 +11,12 @@ const initialUsers = [
     { id: 8, name: "Farhad Jam", email: "FarhadJam@gmail.com" },
 ]
 
-export const UserContext = createContext();
+export const UserContext = createContext({
+    users: [],
+    setUsers: () => {},
+    addUser: () => {},
+    deleteUser: () => {}
+});
 
 const UserContextProvider = ({ children }) => {
     const [users, setUsers] = useState(initialUsers);
