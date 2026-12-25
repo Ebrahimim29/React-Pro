@@ -1,6 +1,13 @@
+// import { useContext } from "react";
+// import { UserContext } from "../UserContext";
 import { createPortal } from "react-dom";
+import { permissionHOC } from "./permissionHOC";
 
 const UserAdd = ({ setShowModal }) => {
+    
+    // const {hasPermission} = useContext(UserContext)    
+    // return hasPermission ? createPortal(
+    
     return createPortal(
         (
         <div className="fixed inset-0 bg-black/70 flex justify-center items-center">
@@ -27,7 +34,8 @@ const UserAdd = ({ setShowModal }) => {
             </div>
         </div>
     )
-     , document.getElementById("modal-root"))        
+    //  , document.getElementById("modal-root")) : null
+     , document.getElementById("modal-root"))
 };
 
-export default UserAdd;
+export default permissionHOC(UserAdd);
