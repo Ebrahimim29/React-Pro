@@ -1,6 +1,7 @@
 import { useState } from "react";
 import UsersList from "./Components/UsersList";
 import UserAdd from "./Components/UserAdd";
+import UseMemo from "./Components/UseMemo";
 
 
 const App = () => {
@@ -33,6 +34,7 @@ const App = () => {
         <h1>Footer</h1>
         Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia laborum aut repellendus veniam fugiat, placeat tempore voluptates recusandae. Necessitatibus quasi ut unde magni labore excepturi hic illum vel deserunt distinctio, eligendi, suscipit magnam minima maxime, doloribus animi dolorem perspiciatis ex.
       </div>
+      <UseMemo/>
     </div>
   );
 };
