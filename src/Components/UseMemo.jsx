@@ -1,9 +1,15 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 
 const UseMemo = () => {
 
     const [count, setCount] = useState(0);
     const [text, setText] = useState("");
+
+    const inputRef = useRef(null);
+
+    useEffect(()=>{
+        inputRef.current.focus();
+    }, [])
 
     const heavyCalculation = useMemo(() => {
         let total = 0;
@@ -27,6 +33,7 @@ const UseMemo = () => {
                     Add Count
                 </button>
                 <input value={text}
+                    ref={inputRef}
                     onChange={(e) => setText(e.target.value)}
                     placeholder="Type SomeThing..."
                     className="w-full px-3 py-2 border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-indigo-500 focus:border-green-600 " />
