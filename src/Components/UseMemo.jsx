@@ -24,7 +24,7 @@ const UseMemo = () => {
 
     return (
         <div className="p-6 max-w-md mx-auto bg-green-500 rounded-xl shadow-md space-y-4 my-4 border-gray-400">
-            <h2 className="text-2xl font-bold text-indigo-600">Without useMemo</h2>
+            <h2 className="text-2xl font-bold text-indigo-600">With UseMemo</h2>
             <p className="text-gray-700 font-medium">Result: <span className="text-red-500 font-bold">{heavyCalculation}</span></p>
             <div className="space-y-3">
                 <button
