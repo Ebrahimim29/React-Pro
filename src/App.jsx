@@ -10,7 +10,11 @@ const App = () => {
   const [page, setPage] = useState("users");
   
   return (
-    <div className="bg-gray-400 p-4 rounded-lg shadow pb-20">
+    <div>
+      <div className="fixed top-0 left-0 h-screen w-full bg-green-200 pr-64 pt-16">Content</div>
+      <div className="bg-amber-200 fixed top-0 left-0 h-16 w-full pr-64">Header</div>
+      <div className="fixed right-0 h-screen w-64 bg-sky-500">Sidebar</div>
+
       <h1 className="text-2xl font-bold text-green-700">سامانه مدیریت کاربران</h1>    
       {/* <UsersList/> */}
       <div className="flex justify-center mb-8 gap-4">

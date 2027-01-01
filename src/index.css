@@ -1,2 +1,12 @@
 @import "tailwindcss";
 
+@font-face {
+    font-family: "shabnam";
+    src: url("/src/assets/Fonts/Shabnam-Bold-FD.ttf") format("woff");
+}
+
+*{
+    font-family: "shabnam";   
+    direction: rtl;
+    text-align: right;
+}
